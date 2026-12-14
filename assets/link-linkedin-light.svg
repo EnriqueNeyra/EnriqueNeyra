@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 167 56" width="167" height="56" role="img" aria-label="LinkedIn"><title>LinkedIn</title><style>
+*{vector-effect:non-scaling-stroke}
+.panel{fill:#F6F2E9;stroke:#E4DDCC;stroke-width:1.5}
+.ink{fill:#1C1B18}.mute{fill:#7B7567}.acc{fill:#E2562B}
+.s,.sm,.h,.sa{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.s{stroke:#1C1B18;stroke-width:1.3}
+.sm{stroke:#7B7567;stroke-width:1}
+.h{stroke:#D2CAB7;stroke-width:1}
+.sa{stroke:#E2562B;stroke-width:1.6}
+.f1,.f2,.f3,.fa,.fb,.fg{stroke:#1C1B18;stroke-width:1.3;stroke-linejoin:round}
+.f1{fill:#FDFBF6}.f2{fill:#F0EADC}.f3{fill:#E2DAC7}
+.fa{fill:#E2562B}.fb{fill:#F3C4AE}.fg{fill:#FDFBF6;fill-opacity:.35}
+.d{fill:#1C1B18}.da{fill:#E2562B}.dm{fill:#7B7567}.dh{fill:#D2CAB7}
+</style><defs><path id="g0" d="M128 0V730H227V90H552V0Z"/><path id="g1" d="M101 0V90H250V640H101V730H499V640H350V90H499V0Z"/><path id="g2" d="M86 0V730H214L432 114Q429 140 426.5 178.5Q424 217 422.5 258.5Q421 300 421 337V730H515V0H386L169 616Q172 590 174.0 552.5Q176 515 177.5 474.0Q179 433 179 397V0Z"/><path id="g3" d="M88 0V730H187V420H289L445 730H553L376 379L562 0H450L287 333H187V0Z"/><path id="g4" d="M97 0V730H522V641H195V424H487V338H195V89H522V0Z"/><path id="g5" d="M88 0V730H284Q355 730 407.5 702.5Q460 675 489.0 625.5Q518 576 518 509V222Q518 155 489.0 105.0Q460 55 407.5 27.5Q355 0 284 0ZM187 88H284Q347 88 383.0 124.0Q419 160 419 222V509Q419 571 383.0 606.5Q347 642 284 642H187Z"/></defs><rect class="panel" x="0.75" y="0.75" width="165.5" height="54.5" rx="27.25"/><g class="ink" transform="translate(28 33) scale(0.01400 -0.01400)"><use href="#g0" x="0"/><use href="#g1" x="760"/><use href="#g2" x="1520"/><use href="#g3" x="2280"/><use href="#g4" x="3040"/><use href="#g5" x="3800"/><use href="#g1" x="4560"/><use href="#g2" x="5320"/></g><polyline class="sa" points="126,33.5 137,22.5" /><polyline class="sa" points="129,22.5 137,22.5 137,30.5" /></svg>
