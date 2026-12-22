@@ -1,7 +1,7 @@
 {
   "user": "EnriqueNeyra",
   "followers": 365,
-  "total_stars": 423,
+  "total_stars": 424,
   "stars": {
     "Aeroq": 131,
     "aether": 138,
@@ -9,7 +9,7 @@
     "EnriqueNeyra": 1,
     "FocusFinder": 40,
     "GasTurbineSupervisedLearning": 5,
-    "inkstant-camera": 0,
+    "inkstant-camera": 1,
     "pi-cloud": 28,
     "pyePaper": 4,
     "StartupSD-Hackathon": 2,
@@ -18,6 +18,6 @@
   "youtube": {
     "channel_id": "UCJdoQVR4aghlT3ypMuFPPOQ",
     "subscribers": 72800,
-    "total_views": 7714857
+    "total_views": 7721324
   }
 }
