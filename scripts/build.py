@@ -302,7 +302,7 @@ def fmt(v):
 
 # ───────────────────────────── the machine ─────────────────────────────
 
-STAGES = ["DESIGN", "PRINT", "ASSEMBLE", "TEST", "FILM", "SHARE"]
+STAGES = ["DESIGN", "PROTOTYPE", "ASSEMBLE", "TEST", "DOCUMENT", "RELEASE"]
 PITCH = 172        # distance between stations, in world units
 PERIOD = 6         # seconds per step of the line
 MOVE = 70          # the belt stands still until this percent of each period
@@ -461,7 +461,7 @@ def machine(d):
     show("dims", 51, 63)
     tools.append(g("dims", dims))
 
-    # ── 02 print: the shell grows a layer at a time ──
+    # ── 02 prototype: the shell grows a layer at a time ──
     cx = D
     back.append(ax.box(cx - 72, -72, -12, 8, 8, 82) + ax.box(cx + 64, -72, -12, 8, 8, 82)
                 + ax.line([(cx + 68, -66, 70), (cx + 68, -66, 96)], "s")
@@ -538,7 +538,7 @@ def machine(d):
     slot_test = g("adv", plate(cx) + inside + outside + cover(cx)
                    + on_screen(cx, R(0, 0, 78, 44, "d epd", 2) + "".join(g(f"scr{i}", part) for i, part in enumerate(lit))))
 
-    # ── 05 film: camera, light, and a viewfinder around the finished thing ──
+    # ── 05 document: camera, light, and a viewfinder around the finished thing ──
     cx = 4 * D
     apex = (cx + 35, -80, 66)
     cam = "".join(ax.line([apex, foot], "s") for foot in ((cx + 10, -64, FLOOR), (cx + 62, -66, FLOOR), (cx + 36, -108, FLOOR)))
@@ -571,7 +571,7 @@ def machine(d):
     show("vf", 8, 60, fade=2)
     tools.append(g("vf", finder))
 
-    # ── 06 share: it drops into a crate and the stars come back out ──
+    # ── 06 release: it drops into a crate and the stars come back out ──
     c0 = x1 + 6
     inside, outside = ax.tub(c0, -50, FLOOR, 130, 100, -14 - FLOOR, 4)
     base.append(inside)
@@ -601,20 +601,20 @@ def machine(d):
 # ───────────────────────────── the hero ─────────────────────────────
 
 def hero(theme, data):
-    d = Doc(1280, 800, theme, "Enrique Neyra. Mechanical engineer and maker. I design it, build it, film it, "
-                              "and share it.")
+    d = Doc(1280, 800, theme, "Enrique Neyra. Engineer. I turn complicated technology into tools people "
+                              "can actually use.")
     d.panel(26)
     X = 64
 
     d.add(O(X + 5, 53.5, 4.5, "da blink"))
-    d.t("BUILDING IN SAN DIEGO, CA", X + 22, 58, 12.5, "mono", "mute", track=0.16)
+    d.t("SAN DIEGO, CA", X + 22, 58, 12.5, "mono", "mute", track=0.16)
     d.t("FIG. 1", 1216, 58, 12.5, "mono", "acc", "end", track=0.16)
-    d.t("HOW A PROJECT GETS MADE", 1216 - d.measure("FIG. 1", 12.5, "mono", 0.16) - 16, 58, 12.5, "mono", "mute",
+    d.t("FROM IDEA TO RELEASE", 1216 - d.measure("FIG. 1", 12.5, "mono", 0.16) - 16, 58, 12.5, "mono", "mute",
         "end", track=0.16)
 
     d.t("Enrique Neyra", X - 6, 228, 138, "serif", "ink")
-    d.t("Mechanical engineer and maker.", X, 290, 37, "italic", "ink")
-    d.t("I design it, build it, film it, and share it.", X, 334, 37, "italic", "mute")
+    d.t("Engineer. I turn complicated technology", X, 290, 37, "italic", "ink")
+    d.t("into tools people can actually use.", X, 334, 37, "italic", "ink")
 
     # The line, scaled to span the panel and sit on its bottom-left corner.
     art, ax, labels = machine(d)
@@ -633,12 +633,10 @@ def hero(theme, data):
     # Readouts, laid out like sensor tiles.
     cells = [
         ("GITHUB STARS", fmt(data["total_stars"])),
-        ("YOUTUBE SUBS", fmt(data["youtube"]["subscribers"])),
         ("VIDEO VIEWS", fmt(data["youtube"]["total_views"])),
-        ("FOLLOWERS", fmt(data["followers"])),
     ]
     cw, top = 148, 668
-    left = 1216 - cw * 4 + 22
+    left = 1216 - cw * len(cells) + 22
     for i, (label, value) in enumerate(cells):
         x = left + i * cw
         if i:
