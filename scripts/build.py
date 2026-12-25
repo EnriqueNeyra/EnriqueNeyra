@@ -601,8 +601,8 @@ def machine(d):
 # ───────────────────────────── the hero ─────────────────────────────
 
 def hero(theme, data):
-    d = Doc(1280, 800, theme, "Enrique Neyra. Engineer. I turn complicated technology into tools people "
-                              "can actually use.")
+    d = Doc(1280, 800, theme, "Enrique Neyra. Engineer. I take technology that usually needs an "
+                              "expert and make it work for everyone else.")
     d.panel(26)
     X = 64
 
@@ -613,8 +613,8 @@ def hero(theme, data):
         "end", track=0.16)
 
     d.t("Enrique Neyra", X - 6, 228, 138, "serif", "ink")
-    d.t("Engineer. I turn complicated technology", X, 290, 37, "italic", "ink")
-    d.t("into tools people can actually use.", X, 334, 37, "italic", "ink")
+    d.t("Engineer. I take technology that usually needs", X, 290, 37, "italic", "ink")
+    d.t("an expert and make it work for everyone else.", X, 334, 37, "italic", "ink")
 
     # The line, scaled to span the panel and sit on its bottom-left corner.
     art, ax, labels = machine(d)

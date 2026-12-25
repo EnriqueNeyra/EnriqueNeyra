@@ -1,4 +1,4 @@
-<a href="https://github.com/EnriqueNeyra?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Enrique Neyra. Engineer. I turn complicated technology into tools people can actually use. An animated drawing of a small assembly line: a part is designed, prototyped, assembled, tested, documented and released." width="100%"></picture></a>
+<a href="https://github.com/EnriqueNeyra?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Enrique Neyra. Engineer. I take technology that usually needs an expert and make it work for everyone else. An animated drawing of a small assembly line: a part is designed, prototyped, assembled, tested, documented and released." width="100%"></picture></a>
 
 <p align="center">
   <a href="https://www.youtube.com/@Enrique-Neyra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-youtube-dark.svg"><img src="assets/link-youtube-light.svg" alt="YouTube" height="38"></picture></a>
