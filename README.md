@@ -7,4 +7,4 @@
   <a href="https://www.linkedin.com/in/enriqueneyra/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn" height="38"></picture></a>
 </p>
 
-<p align="center"><sub>I have a mechanical engineering degree and work in data science and machine learning.<br>My main open-source project is <a href="https://github.com/EnriqueNeyra/syntropy-health">Syntropy Health</a>, a health records app that runs on your own computer.</sub></p>
+<p align="center"><sub>I work on digital twins, which are computer models of real machines that combine physics, field data and machine learning.<br>Outside work I build things I'd want to use myself, publish the code here, and show how they work on <a href="https://www.youtube.com/@Enrique-Neyra">YouTube</a>, where my videos have over 7 million views.</sub></p>
